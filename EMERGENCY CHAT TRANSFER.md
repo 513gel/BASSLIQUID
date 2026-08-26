@@ -50,3 +50,9 @@ npm run dev
 ```
 
 Read this file and `AGENTS.md` first. Never commit `dist/`, `node_modules/`, user audio, exports, or credentials.
+
+## Deployment
+
+- GitHub release: `https://github.com/513gel/BASSLIQUID/releases/tag/v0.1.0`
+- Live test route: `https://13thoni.com/BASSLIQUID/`
+- Website integration and its 16-route suite passed on 2026-08-26; an external GET returned HTTP 200 with the expected title.

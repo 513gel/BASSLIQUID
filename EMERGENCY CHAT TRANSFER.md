@@ -9,6 +9,8 @@ Build BASSLIQUID as a standalone local-first audio-reactive web application, the
 - Local repository: `C:\Users\xxxye\Documents\Codex\2026-08-26\13th-oni-generative-tools\BASSLIQUID`
 - Intended GitHub repository: `513gel/BASSLIQUID`
 - Branch: `main`
+- Latest implementation commit: `4d7c887 feat: build BASSLIQUID v0.1 instrument`
+- Working tree: clean after the handoff refresh commit.
 - Hosting contract: relative-path bundle at `https://13thoni.com/BASSLIQUID/`; the Website task owns routing/navigation and copying the release into `public/BASSLIQUID/`.
 - Build contract: Vite `base: './'`; static output in `dist/`.
 - Storage namespace: `13os:bassliquid:settings:v1`.

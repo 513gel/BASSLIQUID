@@ -1,25 +1,50 @@
 # EMERGENCY CHAT TRANSFER
 
-## Objective
+## Objective and current milestone
 
-Build BASSLIQUID as a standalone public GitHub repository and local-first generative web application, then expose its tested static build through the 13th Oni website.
-
-## Current milestone
-
-Repository baseline. Architecture and the Website integration contract are confirmed; application code has not yet been accepted.
+Build BASSLIQUID as a standalone local-first audio-reactive web application, then expose its tested static build through 13th Oni. The functional v0.1 foundation is complete locally and awaiting parent integration/push.
 
 ## Project facts
 
 - Local repository: `C:\Users\xxxye\Documents\Codex\2026-08-26\13th-oni-generative-tools\BASSLIQUID`
 - Intended GitHub repository: `513gel/BASSLIQUID`
-- Default branch: `main`
-- Hosting target: `https://13thoni.com/BASSLIQUID/` as a relative-path static bundle; storage namespace `13os:bassliquid:*`. The Website task owns site routing, navigation, and copying the release into `public/BASSLIQUID/`.
-- Product constraints: local-first, static-build compatible, deterministic seeds, GPU rendering with fallback, 9:16-first output, no uploads or tracking by default.
+- Branch: `main`
+- Hosting contract: relative-path bundle at `https://13thoni.com/BASSLIQUID/`; the Website task owns routing/navigation and copying the release into `public/BASSLIQUID/`.
+- Build contract: Vite `base: './'`; static output in `dist/`.
+- Storage namespace: `13os:bassliquid:settings:v1`.
+- Privacy: audio stays in the browser; no accounts, analytics, uploads, or runtime network dependencies.
+
+## Completed
+
+- Responsive 13OS editor with a 1080 × 1920 canvas.
+- Ripple Tank and Ferro Bloom deterministic visual families.
+- Demo signal plus Web Audio microphone and local-file analysis.
+- Intensity, smoothing, palette, and seed controls with persistence.
+- Full-resolution PNG capture.
+- Pure deterministic math/audio mapping tests.
+
+## Verification
+
+- `npm test`: 1 file, 10 tests passed.
+- `npm run build`: passed; Vite static bundle generated.
+- Browser QA: both families rendered; family/palette/seed persisted after reload; desktop and 390 × 844 layouts rendered; no console errors.
+- Not directly verified: physical microphone input, arbitrary audio codecs, and the downloaded PNG outside the browser sandbox.
 
 ## Next work
 
-1. Convert the completed architecture package into the v0.1 product spec.
-2. Scaffold the static application under the confirmed subpath contract.
-3. Implement and test the first audio-reactive shader pipeline.
-4. Profile and render-check desktop/mobile/GPU fallback behavior.
-5. Publish a test build and add the 13th Oni launcher route.
+1. Parent task reviews and pushes the standalone repository.
+2. Website task copies the reviewed `dist/` into its owned route and adds navigation.
+3. Add WebGL2 materials (Viscous Chrome and Smoke Veil), retaining Canvas2D fallback.
+4. Add deterministic video/loop export through WebCodecs with MediaRecorder fallback.
+
+## Resume commands
+
+```powershell
+Set-Location 'C:\Users\xxxye\Documents\Codex\2026-08-26\13th-oni-generative-tools\BASSLIQUID'
+npm install
+npm test
+npm run build
+npm run dev
+```
+
+Read this file and `AGENTS.md` first. Never commit `dist/`, `node_modules/`, user audio, exports, or credentials.
